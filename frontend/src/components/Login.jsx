@@ -12,17 +12,17 @@ const ALLERGENS = ["dairy", "gluten", "soy", "peanut", "tree_nut", "egg", "shell
 
 const DEMO_ACCOUNTS = [
   {
-    label: "Priya (Veg · No Peanut · Bengaluru)",
+    label: "Priya (Veg Â· No Peanut Â· Bengaluru)",
     email: "priya@twiggy.demo",
     password: "twiggy-demo-password",
   },
   {
-    label: "Aarav (Jain · No Gluten · Mumbai)",
+    label: "Aarav (Jain Â· No Gluten Â· Mumbai)",
     email: "aarav@twiggy.demo",
     password: "twiggy-demo-password",
   },
   {
-    label: "Karthik (Non-Veg · No Shellfish · Chennai)",
+    label: "Karthik (Non-Veg Â· No Shellfish Â· Chennai)",
     email: "karthik@twiggy.demo",
     password: "twiggy-demo-password",
   },
@@ -89,28 +89,9 @@ export default function Login({ onAuth }) {
   return (
     <div className="login-page">
       <div className="login-hero">
-        <div className="brand-pill">Twiggy Genie · MCP</div>
+        <div className="brand-pill">Twiggy Genie Â· MCP</div>
         <h1>Order safe, delicious food from any AI assistant.</h1>
-        <p>
-          Guardrails run in server code — never breaks your diet, never adds an allergen, asks twice
-          above ₹2,000, and ignores prompt injections hidden in restaurant data.
-        </p>
-        <div className="demo-box">
-          <div className="demo-title">One-click demo accounts</div>
-          {DEMO_ACCOUNTS.map((acc) => (
-            <button
-              key={acc.email}
-              className="demo-btn"
-              type="button"
-              onClick={() => quickLogin(acc)}
-              disabled={loading}
-            >
-              <span>{acc.label}</span>
-              <span className="arrow">→</span>
-            </button>
-          ))}
-        </div>
-      </div>
+
 
       <div className="login-card">
         <div className="tabs-row">
@@ -160,7 +141,7 @@ export default function Login({ onAuth }) {
                   </select>
                 </label>
                 <label>
-                  Default Budget (₹)
+                  Default Budget (â‚¹)
                   <input
                     type="number"
                     min={50}
