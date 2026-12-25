@@ -1,4 +1,11 @@
 # Twiggy Genie — Order Food from Any AI Assistant, Over MCP
+## 🚀 Live Demo
+
+**Web App:** https://twiggy-genie-crmp.onrender.com
+
+**API Documentation:** https://twiggy-genie-crmp.onrender.com/docs
+
+**Remote MCP Endpoint:** https://twiggy-genie-crmp.onrender.com/mcp
 
 India AI Open · Round 2 · AI Engineer (Build).
 
